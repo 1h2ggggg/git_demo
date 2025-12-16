@@ -1,7 +1,7 @@
 #include "stdio.h"
 #include "string.h"
 static void init(void);
-
+static int work(uint32_t Pin);
 int main()
 {
 	printf("Hello Git\r\n");
