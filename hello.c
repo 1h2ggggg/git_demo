@@ -1,7 +1,7 @@
 #include "stdio.h"
 #include "string.h"
 static void init(void);
-
+static void show(void);
 int main()
 {
 	printf("Hello Git\r\n");
