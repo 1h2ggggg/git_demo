@@ -1,11 +1,13 @@
 #include "stdio.h"
 #include "string.h"
+static void init(void);
+
 int main()
 {
 	printf("Hello Git\r\n");
 	return 0;
 }
-static void init()
+static void init(void)
 {
 	uint32_t ret = 0;
 	switch(ret)
@@ -20,4 +22,5 @@ static void init()
 			break;
 	}
 }
+
 
