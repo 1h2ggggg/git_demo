@@ -2,6 +2,7 @@
 #include "string.h"
 static void init(void);
 static int work(uint32_t Pin);
+static void show(void);
 int main()
 {
 	printf("Hello Git\r\n");
